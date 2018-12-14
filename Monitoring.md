@@ -11,3 +11,9 @@ This application is using Spring Actuator to monitoring all APIs
 # Description
 
 HAL interface provides a easily navigation of actuator metrics
+
+Possibly metrics that can be collected
+
+* Time taken of method execution 
+* Application health
+* Date and time of method execution
