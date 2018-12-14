@@ -1,6 +1,6 @@
 # Actuator
 
-This application is using Spring Actuator to monitoring all APIs
+To monitoring this application is using Spring Actuator
 
 # Dependencies
 
