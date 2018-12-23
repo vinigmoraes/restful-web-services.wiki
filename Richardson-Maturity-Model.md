@@ -1,4 +1,4 @@
-# Richardson Maturity Model
+# Description
 
 > A model (developed by Leonard Richardson) that breaks down the principal elements of a REST approach into three steps. These introduce resources, http verbs, and hypermedia controls.
 
