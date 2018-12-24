@@ -2,14 +2,14 @@
 
 In Spring Boot we can create a class to use application.properties values without use `@Value` annotation
 
-**application.properties**
+**application.properties:**
 
 ```
 limits-service.minimum=1
 
 ```
 
-**Configuration class: **
+**Configuration class:**
 
 ```
 @Component
