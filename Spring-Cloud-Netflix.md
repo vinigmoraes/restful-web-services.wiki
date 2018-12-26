@@ -51,7 +51,7 @@ interface CurrencyExchangeServiceProxy {
 
 ```
 
-Add the list of servers in application.properties
+Add the name of application and list of servers in application.properties
 
 `currency-exchange-service.ribbon.listOfServers=http://localhost:8000,http://localhost:8001`
 
