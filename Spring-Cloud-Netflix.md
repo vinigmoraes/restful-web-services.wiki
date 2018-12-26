@@ -26,3 +26,32 @@ interface CurrencyExchangeServiceProxy {
 
 }
 ``` 
+
+## Ribbon
+
+Client Side Load Balancer: Ribbon
+
+Effectually distribute the load between all application instances
+
+**How its works ?**
+
+Add `@RibbonClient(name = "currency-exchange-service")` to service which do requests to another app
+
+Example:
+
+```
+@FeignClient(name = "currency-exchange-service")
+@RibbonClient(name = "currency-exchange-service")
+interface CurrencyExchangeServiceProxy {
+
+    @GetMapping("/currency-exchange/from/{from}/to/{to}")
+    fun exchangeValue(@PathVariable("from") from: String, @PathVariable("to") to: String): CurrencyConversionBean
+
+}
+
+```
+
+Add the list of servers in application.properties
+
+`currency-exchange-service.ribbon.listOfServers=http://localhost:8000,http://localhost:8001`
+
