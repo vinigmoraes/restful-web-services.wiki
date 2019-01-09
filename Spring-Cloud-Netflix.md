@@ -62,7 +62,6 @@ At Netflix, Eureka is used for the following purposes apart from playing a criti
 ## Feign
 
 ```
-@EnableZuulServer
 @EnableZuulProxy
 class NetflixZuulApiGatewayServerApplication
 ```
