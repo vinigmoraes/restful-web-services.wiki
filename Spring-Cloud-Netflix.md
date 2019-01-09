@@ -66,3 +66,10 @@ At Netflix, Eureka is used for the following purposes apart from playing a criti
 class NetflixZuulApiGatewayServerApplication
 ```
 
+**Request example:**
+
+_server, application name and url_
+
+http://localhost:8765/currency-exchange-service/currency-exchange/from/USD/to/BRL
+
+
