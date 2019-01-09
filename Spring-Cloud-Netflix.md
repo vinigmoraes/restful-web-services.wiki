@@ -55,3 +55,8 @@ Add the name of application and list of servers in application.properties
 
 `currency-exchange-service.ribbon.listOfServers=http://localhost:8000,http://localhost:8001`
 
+## Eureka Service Discovery
+
+At Netflix, Eureka is used for the following purposes apart from playing a critical part in mid-tier load balancing.
+
+
