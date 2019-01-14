@@ -72,4 +72,6 @@ _server, application name and url_
 
 `http://localhost:8765/currency-exchange-service/currency-exchange/from/USD/to/BRL`
 
+## Sleuth
 
+Spring Cloud Sleuth implements a distributed tracing solution for Spring Cloud
