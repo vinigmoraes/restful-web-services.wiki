@@ -59,12 +59,16 @@ Add the name of application and list of servers in application.properties
 
 At Netflix, Eureka is used for the following purposes apart from playing a critical part in mid-tier load balancing.
 
-## Feign
+## Zuul
 
 ```
 @EnableZuulProxy
 class NetflixZuulApiGatewayServerApplication
 ```
+
+**How its works ?**
+
+All request pass to one url address (gateway)
 
 **Request example:**
 
