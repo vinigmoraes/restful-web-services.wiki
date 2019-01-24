@@ -79,3 +79,19 @@ _server, application name and url_
 ## Sleuth
 
 Spring Cloud Sleuth implements a distributed tracing solution for Spring Cloud
+
+```
+Spring Cloud Sleuth can help us keep our sanity when debugging a multi-threaded environment. By identifying each operation in a traceId and each step in a spanId we can really begin to break down our analysis of complex jobs in our logs.
+```
+### Hystrix
+
+In summary Hystrix is designed to:
+
+Provide protection and control over failures and latency from services typically accessed over the network
+Stop cascading of failures resulting from some of the services being down
+Fail fast and rapidly recover
+Degrade gracefully where possible
+Real time monitoring and alerting of command center on failures
+
+
+
